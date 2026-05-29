@@ -1,0 +1,4 @@
+Ward III - Bed 02
+1949-07-21 01:03
+Patient claims the corridor counts backwards from six whenever the nurses pass the steel door.
+Sedation ineffective. Writing recovered from blanket hem: flag{patient_06_is_gone}

@@ -1,0 +1,9 @@
+#include "resource_ids.hpp"
+
+1 24 "app.manifest"
+IDR_ROOM1 RCDATA "records/room1.txt"
+IDR_ROOM2 RCDATA "records/room2.txt"
+IDR_ROOM3 RCDATA "records/room3.txt"
+IDR_ROOM4 RCDATA "records/room4.txt"
+IDR_ROOM5 RCDATA "records/room5.txt"
+IDR_ROOM6 RCDATA "records/room6.txt"
